@@ -1,15 +1,15 @@
 {
   "app": "food",
-  "version": "20261202011204",
-  "notes": "Thêm nút Kiểm tra phiên bản (cập nhật qua Internet).\n- Sửa lưu hóa đơn an toàn khi thẻ đầy / mất điện\n- Chống trùng số hóa đơn, chống lệch thống kê\n- In được bill nhiều món",
+  "version": "20261202012245",
+  "notes": "Máy tự đặt IP cố định đuôi .180 (VD 192.168.1.180) khi bắt WiFi tiệm - gõ IP này khi tên .local không vào được. Trùng thì tự lùi .179, .178...",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202011204/firmware.bin",
-    "size": 1381552,
-    "sha256": "da632a97cbe5a32cd9272b4583cfd4fd4228a59c5e7644bf1b172d16ea8bb522"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202012245/firmware.bin",
+    "size": 1385200,
+    "sha256": "f160a1d59e711976320beed660b8bd42b874bb5f7d25b82583b04407b5c03101"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202011204/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202012245/littlefs.bin",
     "size": 2097152,
-    "sha256": "24011c48f9e0037afa6fc385c7f94e37c53696479dbf11b8161d9268737659cf"
+    "sha256": "5da994657be6e94ad15f2dc28e8239be0efd5ffe4cc6a371c959e9c4381b075b"
   }
 }

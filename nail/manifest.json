@@ -1,2 +1,15 @@
-
-{ "app": "nail", "version": "0" }
+{
+  "app": "nail",
+  "version": "20261202005744",
+  "notes": "Bản thử cập nhật qua Internet.\n- Thêm nút Kiểm tra phiên bản\n- Sửa lưu hóa đơn an toàn, chống trùng số, chống lệch thống kê",
+  "firmware": {
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202005744/firmware.bin",
+    "size": 1374336,
+    "sha256": "6d2afcf029f015044938efe1c5752b7f1c50f6cbaeba229a4e530131fe47372f"
+  },
+  "web": {
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202005744/littlefs.bin",
+    "size": 2097152,
+    "sha256": "8153bfca03e08a01b1eb9b9b31f0f9f37587589b3777783a5af976ea205d5faf"
+  }
+}

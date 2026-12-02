@@ -1,15 +1,15 @@
 {
   "app": "nail",
-  "version": "20261202012246",
-  "notes": "Máy tự đặt IP cố định đuôi .180 (VD 192.168.1.180) khi bắt WiFi tiệm - gõ IP này khi tên .local không vào được. Trùng thì tự lùi .179, .178...",
+  "version": "20261202141215",
+  "notes": "Thêm nút Sửa dịch vụ (ghi chú đã sửa từ gì sang gì dưới mỗi dịch vụ).\n- Dòng SĐT khách trên hóa đơn in to rõ hơn",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202012246/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202141215/firmware.bin",
     "size": 1377968,
     "sha256": "faee49bc74b6fbb73bdc0d301974fde22927f56c48e2b0f08326977e3ec9b4f7"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202012246/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202141215/littlefs.bin",
     "size": 2097152,
-    "sha256": "39afac13b8db102437adaec0daec4fb264d7de28a1b00599001c6dac87a9bec7"
+    "sha256": "355c869e419c2bf39d3186eea20e399ce3aa9cbafe3a180c77dd8c9608a08f18"
   }
 }

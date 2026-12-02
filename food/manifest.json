@@ -1,15 +1,15 @@
 {
   "app": "food",
-  "version": "20261202012245",
-  "notes": "Máy tự đặt IP cố định đuôi .180 (VD 192.168.1.180) khi bắt WiFi tiệm - gõ IP này khi tên .local không vào được. Trùng thì tự lùi .179, .178...",
+  "version": "20261202141216",
+  "notes": "Dòng SĐT khách trên hóa đơn in to rõ hơn",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202012245/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202141216/firmware.bin",
     "size": 1385200,
     "sha256": "f160a1d59e711976320beed660b8bd42b874bb5f7d25b82583b04407b5c03101"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202012245/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/food/20261202141216/littlefs.bin",
     "size": 2097152,
-    "sha256": "5da994657be6e94ad15f2dc28e8239be0efd5ffe4cc6a371c959e9c4381b075b"
+    "sha256": "14fb19aa24f453edeb7b8cbf73eb20729ab32700e8eb78d725b94bab2c196e95"
   }
 }

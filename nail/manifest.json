@@ -1,15 +1,15 @@
 {
   "app": "nail",
-  "version": "20261202141215",
-  "notes": "Thêm nút Sửa dịch vụ (ghi chú đã sửa từ gì sang gì dưới mỗi dịch vụ).\n- Dòng SĐT khách trên hóa đơn in to rõ hơn",
+  "version": "20261222182538",
+  "notes": "- Nhân viên và User không còn thấy hoa hồng.\n- Dịch Vụ: tải xuống / đẩy lên tệp .txt, sửa nhanh dạng bảng tính.\n- Thống Kê: lọc theo nhiều dịch vụ, lọc chung với nhân viên.\n- Xuất báo cáo ra file .xlsx (Excel, Google Sheets).\n- Bỏ chế độ Nâng cao (chấm công, công việc, tính lương). Dữ liệu cũ vẫn còn trên thẻ nhớ.",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202141215/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261222182538/firmware.bin",
     "size": 1377968,
     "sha256": "faee49bc74b6fbb73bdc0d301974fde22927f56c48e2b0f08326977e3ec9b4f7"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261202141215/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261222182538/littlefs.bin",
     "size": 2097152,
-    "sha256": "355c869e419c2bf39d3186eea20e399ce3aa9cbafe3a180c77dd8c9608a08f18"
+    "sha256": "bae459e4da021983a5fd22caf2dce0ddcb66a00b43da2176afc29f02d550e223"
   }
 }

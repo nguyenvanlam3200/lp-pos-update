@@ -1,15 +1,15 @@
 {
   "app": "nail",
-  "version": "20261226011349",
-  "notes": "Bản cho tiệm bán, sửa chữa linh kiện điện thoại: sản phẩm có bảo hành, hóa đơn có tên máy/IMEI, tra bảo hành ở Thống Kê",
+  "version": "20261226014644",
+  "notes": "Thống Kê xem riêng từng nhân viên: món đã làm, tiền mặt, chuyển khoản, hoa hồng. Bản cho tiệm bán, sửa chữa linh kiện: bảo hành, tên máy/IMEI, tra bảo hành",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226011349/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226014644/firmware.bin",
     "size": 1377984,
     "sha256": "270588741da532d81285d8df1e33529caf156d35b318831834a6c4d8fdb7b9eb"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226011349/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226014644/littlefs.bin",
     "size": 2097152,
-    "sha256": "4b64da06dc5ede0409d462948880ba35a81306b8922d73893252a253d837dd5a"
+    "sha256": "d07cd4a9b89a22a76ef6ec1de4935202ac88c4ef8a70ad70c12f29d48bf1bb77"
   }
 }

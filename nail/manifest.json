@@ -1,15 +1,15 @@
 {
   "app": "nail",
-  "version": "20261225103026",
-  "notes": "Thống kê lọc dịch vụ hiện số lượng bán và tổng tiền từng dịch vụ, có trong file báo cáo; bảng dịch vụ rộng hết màn hình",
+  "version": "20261226011349",
+  "notes": "Bản cho tiệm bán, sửa chữa linh kiện điện thoại: sản phẩm có bảo hành, hóa đơn có tên máy/IMEI, tra bảo hành ở Thống Kê",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261225103026/firmware.bin",
-    "size": 1377968,
-    "sha256": "faee49bc74b6fbb73bdc0d301974fde22927f56c48e2b0f08326977e3ec9b4f7"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226011349/firmware.bin",
+    "size": 1377984,
+    "sha256": "270588741da532d81285d8df1e33529caf156d35b318831834a6c4d8fdb7b9eb"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261225103026/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226011349/littlefs.bin",
     "size": 2097152,
-    "sha256": "f2b53893d7a7fb880c0950cc48fa0729434ee2d3e8c2125adc5c4f234bf11fa0"
+    "sha256": "4b64da06dc5ede0409d462948880ba35a81306b8922d73893252a253d837dd5a"
   }
 }

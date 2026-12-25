@@ -1,0 +1,15 @@
+{
+  "app": "banlinhkien",
+  "version": "20261226011349",
+  "notes": "Bản cho tiệm bán, sửa chữa linh kiện điện thoại: sản phẩm có bảo hành, hóa đơn có tên máy/IMEI, tra bảo hành ở Thống Kê",
+  "firmware": {
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226011349/firmware.bin",
+    "size": 1377984,
+    "sha256": "270588741da532d81285d8df1e33529caf156d35b318831834a6c4d8fdb7b9eb"
+  },
+  "web": {
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226011349/littlefs.bin",
+    "size": 2097152,
+    "sha256": "4b64da06dc5ede0409d462948880ba35a81306b8922d73893252a253d837dd5a"
+  }
+}

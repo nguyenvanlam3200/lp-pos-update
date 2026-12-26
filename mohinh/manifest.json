@@ -1,10 +1,10 @@
 {
   "app": "mohinh",
-  "version": "20261226163832",
-  "notes": "Thêm tab Điều khiển: mỗi dãy có nút Tắt, Thuận, Ngược. Tab Cài đặt đèn dời ra cuối.",
+  "version": "20261226172530",
+  "notes": "Sửa lỗi tải từ GitHub khi nguồn yếu, bỏ mật khẩu cập nhật, thêm tab Điều khiển",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/mohinh/20261226163832/firmware.bin",
-    "size": 1203840,
-    "sha256": "acd6fd28e3d7f3145dd8598ffb3c24436dd4f384cfc4633456f41aad1840bd55"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/mohinh/20261226172530/firmware.bin",
+    "size": 1203712,
+    "sha256": "3f407004bccaafbdfdba76a51da6aa3bd9eb467c6db61bae91b22c197dd24916"
   }
 }

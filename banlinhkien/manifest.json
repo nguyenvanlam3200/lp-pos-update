@@ -1,15 +1,15 @@
 {
   "app": "banlinhkien",
-  "version": "20261226014644",
-  "notes": "Thống Kê xem riêng từng nhân viên: món đã làm, tiền mặt, chuyển khoản, hoa hồng. Bản cho tiệm bán, sửa chữa linh kiện: bảo hành, tên máy/IMEI, tra bảo hành",
+  "version": "20261226032940",
+  "notes": "Chạy nhanh và ổn định hơn: lưu hóa đơn, mở thống kê tháng nhanh hơn, không còn đứng máy khi 1 điện thoại mất sóng, hết khởi động lại liên tục lúc 2-3h sáng, tự nối lại WiFi giữ đúng địa chỉ .180, bỏ chặn lệch ngày giờ",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226014644/firmware.bin",
-    "size": 1377984,
-    "sha256": "270588741da532d81285d8df1e33529caf156d35b318831834a6c4d8fdb7b9eb"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226032940/firmware.bin",
+    "size": 1380928,
+    "sha256": "30dd71a345d5f0dbba2860d19915f5ba33bd58d4a3ecc01afaf2cf4b71aa7eab"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226014644/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261226032940/littlefs.bin",
     "size": 2097152,
-    "sha256": "d07cd4a9b89a22a76ef6ec1de4935202ac88c4ef8a70ad70c12f29d48bf1bb77"
+    "sha256": "98541c4a4bdbf2a7b12e321da5baa5821603e793d104cd5c70b0d20692d426cf"
   }
 }

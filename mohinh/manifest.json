@@ -1,10 +1,10 @@
 {
   "app": "mohinh",
-  "version": "20261226162516",
-  "notes": "Thêm chọn thứ tự màu LED (GRB, RGB, BGR, RBG, GBR, BRG) chung cho cả mạch",
+  "version": "20261226163832",
+  "notes": "Thêm tab Điều khiển: mỗi dãy có nút Tắt, Thuận, Ngược. Tab Cài đặt đèn dời ra cuối.",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/mohinh/20261226162516/firmware.bin",
-    "size": 1203424,
-    "sha256": "7eb66372c09515df24b352fdc1023d6fd7805596cc1914fddf449d26540df196"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/mohinh/20261226163832/firmware.bin",
+    "size": 1203840,
+    "sha256": "acd6fd28e3d7f3145dd8598ffb3c24436dd4f384cfc4633456f41aad1840bd55"
   }
 }

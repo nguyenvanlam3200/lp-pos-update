@@ -1,15 +1,15 @@
 {
   "app": "nail",
-  "version": "20261226032940",
-  "notes": "Chạy nhanh và ổn định hơn: lưu hóa đơn, mở thống kê tháng nhanh hơn, không còn đứng máy khi 1 điện thoại mất sóng, hết khởi động lại liên tục lúc 2-3h sáng, tự nối lại WiFi giữ đúng địa chỉ .180, bỏ chặn lệch ngày giờ",
+  "version": "20261225103026",
+  "notes": "Thống kê lọc dịch vụ hiện số lượng bán và tổng tiền từng dịch vụ, có trong file báo cáo; bảng dịch vụ rộng hết màn hình",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226032940/firmware.bin",
-    "size": 1380928,
-    "sha256": "30dd71a345d5f0dbba2860d19915f5ba33bd58d4a3ecc01afaf2cf4b71aa7eab"
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261225103026/firmware.bin",
+    "size": 1377968,
+    "sha256": "faee49bc74b6fbb73bdc0d301974fde22927f56c48e2b0f08326977e3ec9b4f7"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261226032940/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/nail/20261225103026/littlefs.bin",
     "size": 2097152,
-    "sha256": "98541c4a4bdbf2a7b12e321da5baa5821603e793d104cd5c70b0d20692d426cf"
+    "sha256": "f2b53893d7a7fb880c0950cc48fa0729434ee2d3e8c2125adc5c4f234bf11fa0"
   }
 }

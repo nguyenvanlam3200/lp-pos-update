@@ -1,15 +1,15 @@
 {
   "app": "banlinhkien",
-  "version": "20261227002306",
-  "notes": "Trang Cập nhật phần mềm hiện thêm dòng Loại máy: Bán linh kiện để dễ nhận biết máy đang chạy bản nào",
+  "version": "20261227005621",
+  "notes": "Nhân viên tra được bảo hành; tạo hóa đơn nhiều sản phẩm nhanh hơn; hiện sản phẩm và tiền mặt/chuyển khoản ngoài danh sách; lọc theo chữ (VD: LK); giảm giá, phụ thu theo % hoặc số tiền; thanh toán vừa tiền mặt vừa chuyển khoản; lưu không cần in; admin sửa được hóa đơn",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227002306/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227005621/firmware.bin",
     "size": 1381008,
     "sha256": "b55221e710d37bab2024e51cc56a6e842fafba5f2efa6c2fb4f7bc1ef9acbf51"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227002306/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227005621/littlefs.bin",
     "size": 2097152,
-    "sha256": "952141e247606e8813ffd7f89d24fd5adb88713c39bc6f09e585e5d76555742a"
+    "sha256": "f7bcba54c5c351ec13b51fc52e68f9aea7c4bf9e24a4d52f38c5590f0eebcf76"
   }
 }

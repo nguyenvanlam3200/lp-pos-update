@@ -1,15 +1,15 @@
 {
   "app": "banlinhkien",
-  "version": "20261227011905",
-  "notes": "Các ô nhập số tiền tự thêm dấu chấm ngăn cách (100.000): đơn giá, tiền mặt khách đưa, giảm giá, phụ thu",
+  "version": "20261227111156",
+  "notes": "Thống kê: hiện tổng số hóa đơn bên phải dòng Danh sách hóa đơn",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227011905/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227111156/firmware.bin",
     "size": 1381008,
     "sha256": "b55221e710d37bab2024e51cc56a6e842fafba5f2efa6c2fb4f7bc1ef9acbf51"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227011905/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227111156/littlefs.bin",
     "size": 2097152,
-    "sha256": "6a35de90426fabbe97ce4347b3e5ffba4a0ccaaadc8eb988de98bf7963e44089"
+    "sha256": "954831a64953d08ed473da7f40e1a4533753ea9c6a059d9bfd5e52af99c32033"
   }
 }

@@ -1,15 +1,15 @@
 {
   "app": "banlinhkien",
-  "version": "20261229132248",
-  "notes": "Tạo / sửa hóa đơn: bắt buộc chọn nhân viên cho mọi sản phẩm, kể cả không có hoa hồng",
+  "version": "20261230003641",
+  "notes": "Admin thêm được hóa đơn cho ngày đã qua (nhập bù bill sót)",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261229132248/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261230003641/firmware.bin",
     "size": 1381008,
     "sha256": "b55221e710d37bab2024e51cc56a6e842fafba5f2efa6c2fb4f7bc1ef9acbf51"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261229132248/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261230003641/littlefs.bin",
     "size": 2097152,
-    "sha256": "59968763b835ae2acd6bec7a2992f127e0ce35ab62cd7308247f57ea4bca92f1"
+    "sha256": "b761f14cf0bf5844fdb7642284831d032a2db73a1684bed8ffd92385c4bc3fe0"
   }
 }

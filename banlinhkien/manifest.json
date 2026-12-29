@@ -1,15 +1,15 @@
 {
   "app": "banlinhkien",
-  "version": "20261227152550",
-  "notes": "Tạo hóa đơn: thêm ô Dòng máy, nhập giá thực tế, tự lưu thành sản phẩm mới cho lần sau. Sửa lỗi 2 máy cùng thêm / sửa sản phẩm bị mất",
+  "version": "20261229131121",
+  "notes": "Dòng máy là ghi chú trong ngoặc sau tên dịch vụ (hóa đơn, bill in, thống kê), không tạo dịch vụ mới; sửa giá trên hóa đơn không đổi giá mặc định",
   "firmware": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227152550/firmware.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261229131121/firmware.bin",
     "size": 1381008,
     "sha256": "b55221e710d37bab2024e51cc56a6e842fafba5f2efa6c2fb4f7bc1ef9acbf51"
   },
   "web": {
-    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261227152550/littlefs.bin",
+    "url": "https://raw.githubusercontent.com/nguyenvanlam3200/lp-pos-update/main/banlinhkien/20261229131121/littlefs.bin",
     "size": 2097152,
-    "sha256": "4f195db45d0c3683d7bc525d69345c4431ec57cdf3ac93dd4d43b694307bfdc0"
+    "sha256": "fe8211e49101806810c95a6501a8b4d3f1bc75725811741f9d004f0ad735f353"
   }
 }
